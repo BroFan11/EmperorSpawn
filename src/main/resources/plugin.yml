@@ -1,0 +1,24 @@
+name: EmperorSpawn
+version: '${version}'
+main: me.brofan11.emperorSpawn.EmperorSpawn
+api-version: '1.18'
+authors: [ BroFan11 ]
+description: A spawn plugin that overrides all other spawnpoints
+
+commands:
+  setspawn:
+    description: Set the server spawn location
+    usage: /setspawn
+    permission: emperorspawn.setspawn
+  spawn:
+    description: Teleport to the server spawn
+    usage: /spawn
+    permission: emperorspawn.spawn
+
+permissions:
+  emperorspawn.setspawn:
+    description: Allows setting the server spawn
+    default: op
+  emperorspawn.spawn:
+    description: Allows teleporting to spawn
+    default: true

@@ -1,0 +1,18 @@
+# EmperorSpawn Configuration
+
+# Teleport players to spawn when they join the server
+spawn-on-join: true
+
+# Worlds where the spawn plugin is disabled
+# Players in these worlds won't be teleported to spawn on join/respawn
+disabled-worlds:
+  - "example_world_nether"
+  - "example_world_the_end"
+
+# Messages (supports & color codes)
+messages:
+  spawn-set: "&aSpawn has been set to your current location!"
+  teleported: "&aTeleported to spawn!"
+  no-spawn: "&cSpawn has not been set yet!"
+  no-permission: "&cYou don't have permission to do that!"
+  disabled-world: "&cSpawn is disabled in this world!"
