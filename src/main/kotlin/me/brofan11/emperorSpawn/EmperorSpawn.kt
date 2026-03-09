@@ -1,5 +1,6 @@
 package me.brofan11.emperorSpawn
 
+import me.brofan11.emperorSpawn.commands.DelSpawnCommand
 import me.brofan11.emperorSpawn.commands.SetSpawnCommand
 import me.brofan11.emperorSpawn.commands.SpawnCommand
 import me.brofan11.emperorSpawn.listeners.SpawnListener
@@ -21,6 +22,7 @@ class EmperorSpawn : JavaPlugin() {
 
         getCommand("setspawn")?.setExecutor(SetSpawnCommand())
         getCommand("spawn")?.setExecutor(SpawnCommand())
+        getCommand("delspawn")?.setExecutor(DelSpawnCommand())
 
         server.pluginManager.registerEvents(SpawnListener(), this)
 
@@ -38,6 +40,11 @@ class EmperorSpawn : JavaPlugin() {
         config.set("spawn.z", location.z)
         config.set("spawn.yaw", location.yaw.toDouble())
         config.set("spawn.pitch", location.pitch.toDouble())
+        saveConfig()
+    }
+
+    fun delSpawn() {
+        config.set("spawn", null)
         saveConfig()
     }
 

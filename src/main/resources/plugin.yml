@@ -3,7 +3,7 @@ version: '${version}'
 main: me.brofan11.emperorSpawn.EmperorSpawn
 api-version: '1.18'
 authors: [ BroFan11 ]
-description: A spawn plugin that overrides all other spawnpoints
+description: A basic spawn plugin
 
 commands:
   setspawn:
@@ -14,6 +14,10 @@ commands:
     description: Teleport to the server spawn
     usage: /spawn
     permission: emperorspawn.spawn
+  delspawn:
+    description: Delete the server spawn location
+    usage: /delspawn
+    permission: emperorspawn.delspawn
 
 permissions:
   emperorspawn.setspawn:
@@ -22,3 +26,6 @@ permissions:
   emperorspawn.spawn:
     description: Allows teleporting to spawn
     default: true
+  emperorspawn.delspawn:
+    description: Allows deleting the server spawn
+    default: op

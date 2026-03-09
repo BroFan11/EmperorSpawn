@@ -16,3 +16,4 @@ messages:
   no-spawn: "&cSpawn has not been set yet!"
   no-permission: "&cYou don't have permission to do that!"
   disabled-world: "&cSpawn is disabled in this world!"
+  spawn-deleted: "&aSpawn has been deleted!"
